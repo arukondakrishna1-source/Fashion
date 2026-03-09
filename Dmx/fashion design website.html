@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fashion Design Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Fashion Design Studio</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Collections</a>
+<a href="#">Designs</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Welcome to Fashion World</h2>
+<p>Explore latest fashion designs</p>
+<button onclick="showMessage()">Explore</button>
+</section>
+
+<section class="gallery">
+
+<h2>Trending Designs</h2>
+
+<div class="card">
+<img src="images/design1.jpg">
+<p>Summer Dress</p>
+</div>
+
+<div class="card">
+<img src="images/design2.jpg">
+<p>Casual Outfit</p>
+</div>
+
+<div class="card">
+<img src="images/design3.jpg">
+<p>Party Wear</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Fashion Design Studio</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+body{
+font-family: Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:black;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+.hero{
+text-align:center;
+padding:60px;
+background:#ffccd5;
+}
+
+button{
+padding:10px 20px;
+border:none;
+background:black;
+color:white;
+cursor:pointer;
+}
+
+.gallery{
+padding:30px;
+text-align:center;
+}
+
+.card{
+display:inline-block;
+margin:20px;
+background:white;
+padding:10px;
+border-radius:10px;
+}
+
+.card img{
+width:200px;
+height:250px;
+}
+
+footer{
+text-align:center;
+padding:10px;
+background:black;
+color:white;
+}
